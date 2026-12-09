@@ -1,0 +1,155 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "LV",
+  "name": "Latvia"
+ },
+ "at": "2026-12-09T18:02:11Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 143799,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 12647,
+   "bytes": 899777,
+   "south": 53.9404,
+   "north": 56.3688
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 13131,
+   "bytes": 899791,
+   "south": 56.3688,
+   "north": 56.5566
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 13312,
+   "bytes": 899723,
+   "south": 56.5566,
+   "north": 56.7198
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 13374,
+   "bytes": 899727,
+   "south": 56.7197,
+   "north": 56.8754
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 13594,
+   "bytes": 899754,
+   "south": 56.8753,
+   "north": 56.9314
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 13360,
+   "bytes": 899756,
+   "south": 56.9313,
+   "north": 56.9513
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 13279,
+   "bytes": 899732,
+   "south": 56.9512,
+   "north": 56.9664
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 13391,
+   "bytes": 899766,
+   "south": 56.9663,
+   "north": 57.0139
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 13434,
+   "bytes": 899770,
+   "south": 57.0139,
+   "north": 57.1817
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 13284,
+   "bytes": 899765,
+   "south": 57.1817,
+   "north": 57.4293
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 10993,
+   "bytes": 745788,
+   "south": 57.4293,
+   "north": 59.6768
+  }
+ ],
+ "bytes": 9743349,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 77374,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 11942,
+    "bytes": 899772,
+    "south": 55.6687,
+    "north": 56.4142
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 11729,
+    "bytes": 899735,
+    "south": 56.4141,
+    "north": 56.6419
+   },
+   {
+    "file": "cities/part-0003.json",
+    "count": 11610,
+    "bytes": 899775,
+    "south": 56.6418,
+    "north": 56.8781
+   },
+   {
+    "file": "cities/part-0004.json",
+    "count": 11529,
+    "bytes": 899786,
+    "south": 56.8781,
+    "north": 57.0918
+   },
+   {
+    "file": "cities/part-0005.json",
+    "count": 11453,
+    "bytes": 899766,
+    "south": 57.0918,
+    "north": 57.3157
+   },
+   {
+    "file": "cities/part-0006.json",
+    "count": 11449,
+    "bytes": 899730,
+    "south": 57.3157,
+    "north": 57.5446
+   },
+   {
+    "file": "cities/part-0007.json",
+    "count": 7662,
+    "bytes": 603863,
+    "south": 57.5446,
+    "north": 58.0698
+   }
+  ],
+  "bytes": 6002427
+ },
+ "repository": "civic-perks-osm-lv",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
