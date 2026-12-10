@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.64,"west":23.25,"north":56.65,"east":23.26},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11294052067",56.64558,23.25545,"","public_transport/stop_position"],["node/9371023505",56.64561,23.2555,"Galenieki","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.78,"west":27.66,"north":56.79,"east":27.67},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9962209211",56.78701,27.6681,"","amenity/drinking_water"],["way/799040316",56.78752,27.66884,"Kārsavas kapi","landuse/cemetery"]]}

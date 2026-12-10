@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.08,"west":24.92,"north":57.09,"east":24.93},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/389161228",57.08952,24.92635,"","public_transport/stop_position"],["node/389161227",57.08956,24.92623,"Liepsalas","highway/bus_stop"]]}

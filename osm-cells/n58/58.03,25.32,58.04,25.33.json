@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":58.03,"west":25.32,"north":58.04,"east":25.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13825493873",58.03629,25.32682,"","public_transport/stop_position"],["node/13825493874",58.03629,25.32689,"Inčkalni","highway/bus_stop"]]}
